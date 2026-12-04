@@ -1,0 +1,3 @@
+[submodule "sql-llm-assistant"]
+	path = sql-llm-assistant
+	url = https://github.com/rockdady1966/sql-llm-assistant.git

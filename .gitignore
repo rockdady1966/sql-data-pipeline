@@ -9,4 +9,3 @@ htmlcov/
 .env
 sql-data-pipeline/
 
-sql-llm-assistant/

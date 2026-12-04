@@ -8,3 +8,5 @@ htmlcov/
 *.db
 .env
 sql-data-pipeline/
+
+sql-llm-assistant/

@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+alembic
+pydantic
+pyodbc
+python-dotenv
+argon2-cffi
+pytest

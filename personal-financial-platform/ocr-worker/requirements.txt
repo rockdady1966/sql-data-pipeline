@@ -1,0 +1,4 @@
+tesseract
+opencv-python
+pymupdf
+pandas

@@ -1,0 +1,22 @@
+version: '3.9'
+
+services:
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "3000:3000"
+
+  backend:
+    build: ./backend
+    ports:
+      - "8000:8000"
+
+  ocr-worker:
+    build: ./ocr-worker
+
+  ai-service:
+    build: ./ai-service
+
+  scheduler:
+    build: ./scheduler
